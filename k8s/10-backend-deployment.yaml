@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/rrc-w2025-cnagtalon/module_6_part3-backend:latest
+          image: ghcr.io/rrc-w2025-cnagtalon/module_6_part3-backend:d54ec3b239ed8454af0a1084cd4738968a43ec1c
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
